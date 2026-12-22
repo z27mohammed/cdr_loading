@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Loading</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<header class="gantry">
+  <div class="sign main"><span class="tab" id="online" hidden></span><h1 id="server"></h1><p id="slogan"></p></div>
+  <div class="sign tip" id="tipSign" hidden><p id="tip"></p></div>
+</header>
+
+<footer>
+  <p class="who"><strong id="hello"></strong><span id="discord" dir="ltr"></span></p>
+  <p class="hint" id="hint" hidden></p>
+  <button id="mute" type="button" hidden></button>
+  <div class="route" id="route" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i id="bar"></i><b id="pin"></b></div>
+  <dl class="score" id="score" hidden><dt id="lStreak"></dt><dd id="streak">0</dd><dt id="lBest"></dt><dd id="best">0</dd></dl>
+  <p class="dist"><span id="city"></span> <strong id="km"></strong></p>
+</footer>
+
+<script src="scene.js"></script>
+<script src="game.js"></script>
+<script src="main.js"></script>

@@ -1,0 +1,13 @@
+{
+  "hello": "Hi %s",
+  "online": "%s / %s online",
+  "left": "%s km",
+  "arrived": "Arriving",
+  "hop": "Click or press Space to hop. Hold to go higher.",
+  "streak": "Clean drive",
+  "best": "Best",
+  "metres": "%s m",
+  "mute": "Sound off",
+  "unmute": "Sound on",
+  "progress": "Loading"
+}

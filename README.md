@@ -1,0 +1,69 @@
+# cdr_loading: a loading screen you can play
+> **v1.0.0, free.** Made by Cedar Scripts. Support, feedback and bug reports: https://discord.gg/N7MJxzhPAS
+
+![Demo: driving from sunset to dawn while loading](.github/media/demo.gif)
+
+Your players drive a lowrider to the city while they connect. The loading progress is the drive: it starts at sunset, goes through the night, and the city gets closer until the sun comes up. Press Space or click to hop over potholes and cones.
+
+- **Frameworks:** none needed. Works with Qbox, QBCore, ESX or your own
+- **Dependencies:** none
+- **Languages:** English, Italiano, العربية (full right-to-left layout)
+- **License:** MIT, free
+
+## What players see
+- Your server name, slogan, Discord and rules or tips on highway signs
+- Their own name and how many people are online
+- A one-button game: hop over potholes and cones, collect stars, beat your best clean drive. Nobody can lose, a bump only resets the distance
+- The game starts with the first hop. Whoever does nothing simply watches the drive
+- The best score and the sound choice are remembered on the player's PC
+
+![Arabic version, right to left](.github/media/arabic.png)
+
+## Install
+**[Download the zip](https://github.com/z27mohammed/cdr_loading/releases/latest)** and unpack it.
+
+1. Put `cdr_loading` in your resources folder and add `ensure cdr_loading` to server.cfg.
+2. Stop or remove your old loading screen (for example `esx_loadingscreen`). FiveM shows only one.
+3. Set your server name, slogan, Discord and tips in `config.lua`.
+4. Language: `setr ox:locale "en"` in server.cfg (or `it`, `ar`).
+5. Recommended: `setr sv_showBusySpinnerOnLoadingScreen false` in server.cfg. It hides FiveM's own spinner in the bottom right corner, where the distance is shown.
+
+## Config
+| Setting | What it does |
+|---|---|
+| `ServerName`, `Slogan`, `City`, `Discord` | Texts on the signs. Plain text, or one per language |
+| `Tips`, `TipSeconds` | Your rules or tips, one at a time |
+| `ShowPlayers` | Shows "31 / 64 online" |
+| `Accent` | Colour of the car, the progress line and the button |
+| `Game` | `false`: the car only drives, nothing to jump over |
+| `Sounds` | Hop and pick-up sounds, only while playing |
+| `Music`, `MusicVolume` | Your own .mp3 or .ogg from `web/music`. Nothing is included, use music you have the rights to |
+
+To see it without a server, open `web/index.html` in a browser.
+
+## When does it close?
+As soon as the player's session is ready, with a short fade. If your multicharacter or spawn script closes the loading screen earlier, that works too.
+
+## Add a language
+Copy `locales/en.json`, translate it and name it after your `ox:locale`, for example `de.json`. Texts in `config.lua` get the same key: `{ en = 'Hello', de = 'Hallo' }`.
+
+## Credits
+Code and artwork: Cedar Scripts. Fonts: Barlow Condensed and Alexandria, both under the SIL Open Font License.
+
+## More from Cedar Scripts
+Playing while loading is fun, playing in the city too: **Cedar Arcade** puts 8 original arcade games on cabinets on your map, with tickets, prizes and tournaments.
+
+- [Cedar Arcade](https://cedarscripts.gumroad.com/l/cdr-arcade), €24.99: 8 original arcade games on cabinets you place
+- [HUD Pro](https://cedarscripts.gumroad.com/l/cdr-hud-pro), €19.99: HUD that players rearrange by dragging, with a server default and locks
+- [Cedar UI](https://cedarscripts.gumroad.com/l/cdr-ui), €19.99: notifications, menus, dialogs, progress and 8 skill checks in 6 themes
+- [Excavation](https://cedarscripts.gumroad.com/l/cdr-excavation), €22.99: co-op archaeology job
+- [Paparazzi](https://cedarscripts.gumroad.com/l/cdr-paparazzi), €17.99: celebrity photo job
+- [Busking Pro](https://cedarscripts.gumroad.com/l/cdr-busking-pro), €7.99: bands, rhythm charts and a leaderboard for `cdr_busking`
+
+Full store: https://cedarscripts.gumroad.com
+
+**Free too:** [cdr_hud](https://github.com/z27mohammed/cdr_hud), [cdr_deathscreen](https://github.com/z27mohammed/cdr_deathscreen), [cdr_busking](https://github.com/z27mohammed/cdr_busking)
+
+## Support
+Discord: https://discord.gg/N7MJxzhPAS (#support, #bug-reports). English, Italiano, العربية.
+Made by Cedar Scripts.
