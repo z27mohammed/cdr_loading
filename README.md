@@ -1,4 +1,4 @@
-# cdr_loading: a loading screen you can play
+# cdr_loading: free FiveM loading screen you can play
 > **v1.0.0, free.** Made by Cedar Scripts. Support, feedback and bug reports: https://discord.gg/N7MJxzhPAS
 
 **[▶ Play it in your browser](https://z27mohammed.github.io/cedar-demos/loading/)**, nothing to install.
@@ -22,7 +22,7 @@ Your players drive a lowrider to the city while they connect. The loading progre
 ![Arabic version, right to left](.github/media/arabic.png)
 
 ## Install
-**[Download the zip](https://github.com/z27mohammed/cdr_loading/archive/refs/tags/v1.0.0.zip)**, unpack it and rename the folder to `cdr_loading`.
+**[Download cdr_loading.zip](https://github.com/z27mohammed/cdr_loading/releases/latest/download/cdr_loading.zip)** and unpack it.
 
 1. Put `cdr_loading` in your resources folder and add `ensure cdr_loading` to server.cfg.
 2. Stop or remove your old loading screen (for example `esx_loadingscreen`). FiveM shows only one.
