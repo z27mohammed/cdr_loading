@@ -20,7 +20,7 @@ Your players drive a lowrider to the city while they connect. The loading progre
 ![Arabic version, right to left](.github/media/arabic.png)
 
 ## Install
-**[Download the zip](https://github.com/z27mohammed/cdr_loading/releases/latest)** and unpack it.
+**[Download the zip](https://github.com/z27mohammed/cdr_loading/archive/refs/tags/v1.0.0.zip)**, unpack it and rename the folder to `cdr_loading`.
 
 1. Put `cdr_loading` in your resources folder and add `ensure cdr_loading` to server.cfg.
 2. Stop or remove your old loading screen (for example `esx_loadingscreen`). FiveM shows only one.
