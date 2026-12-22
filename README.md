@@ -1,6 +1,8 @@
 # cdr_loading: a loading screen you can play
 > **v1.0.0, free.** Made by Cedar Scripts. Support, feedback and bug reports: https://discord.gg/N7MJxzhPAS
 
+**[▶ Play it in your browser](https://z27mohammed.github.io/cedar-demos/loading/)**, nothing to install.
+
 ![Demo: driving from sunset to dawn while loading](.github/media/demo.gif)
 
 Your players drive a lowrider to the city while they connect. The loading progress is the drive: it starts at sunset, goes through the night, and the city gets closer until the sun comes up. Press Space or click to hop over potholes and cones.
@@ -55,7 +57,7 @@ Playing while loading is fun, playing in the city too: **Cedar Arcade** puts 8 o
 
 [![Cedar Arcade: some of the games](.github/media/arcade.png)](https://cedarscripts.gumroad.com/l/cdr-arcade)
 
-- [Cedar Arcade](https://cedarscripts.gumroad.com/l/cdr-arcade), €24.99: 8 original arcade games on cabinets you place
+- [Cedar Arcade](https://cedarscripts.gumroad.com/l/cdr-arcade), €24.99: 8 original arcade games on cabinets you place. **[Play 2 of the games in your browser](https://z27mohammed.github.io/cedar-demos/arcade/)**
 - [HUD Pro](https://cedarscripts.gumroad.com/l/cdr-hud-pro), €19.99: HUD that players rearrange by dragging, with a server default and locks
 - [Cedar UI](https://cedarscripts.gumroad.com/l/cdr-ui), €19.99: notifications, menus, dialogs, progress and 8 skill checks in 6 themes
 - [Excavation](https://cedarscripts.gumroad.com/l/cdr-excavation), €22.99: co-op archaeology job
