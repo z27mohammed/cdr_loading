@@ -55,7 +55,7 @@ Code and artwork: Cedar Scripts. Fonts: Barlow Condensed and Alexandria, both un
 ## More from Cedar Scripts
 Playing while loading is fun, playing in the city too: **Cedar Arcade** puts 8 original arcade games on cabinets on your map, with tickets, prizes and tournaments.
 
-[![Cedar Arcade: some of the games](.github/media/arcade.png)](https://cedarscripts.gumroad.com/l/cdr-arcade)
+[![Cedar Arcade: the eight games](.github/media/arcade.gif)](https://cedarscripts.gumroad.com/l/cdr-arcade)
 
 - [Cedar Arcade](https://cedarscripts.gumroad.com/l/cdr-arcade), €24.99: 8 original arcade games on cabinets you place. **[Play 2 of the games in your browser](https://z27mohammed.github.io/cedar-demos/arcade/)**
 - [HUD Pro](https://cedarscripts.gumroad.com/l/cdr-hud-pro), €19.99: HUD that players rearrange by dragging, with a server default and locks
