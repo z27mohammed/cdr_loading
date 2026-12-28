@@ -1,0 +1,13 @@
+{
+  "hello": "Cześć, %s",
+  "online": "%s / %s online",
+  "left": "%s km",
+  "arrived": "Już prawie",
+  "hop": "Kliknij lub naciśnij spację, aby podskoczyć. Przytrzymaj, aby skoczyć wyżej.",
+  "streak": "Czysta jazda",
+  "best": "Rekord",
+  "metres": "%s m",
+  "mute": "Dźwięk wył.",
+  "unmute": "Dźwięk wł.",
+  "progress": "Wczytywanie"
+}

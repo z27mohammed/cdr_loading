@@ -4,8 +4,8 @@ lua54 'yes'
 
 name 'cdr_loading'
 author 'Cedar Scripts'
-description 'Loading screen with a small game: drive a lowrider to the city while you connect. Standalone. EN / IT / AR (RTL). Support: discord.gg/N7MJxzhPAS'
-version '1.0.0'
+description 'Loading screen with a small game: drive a lowrider to the city while you connect. Standalone. EN / IT / AR (RTL) / DE / FR / ES / PT-BR / TR / PL / NL. Support: discord.gg/N7MJxzhPAS'
+version '1.1.0'
 license 'MIT'
 
 loadscreen 'web/index.html'

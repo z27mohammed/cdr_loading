@@ -1,0 +1,13 @@
+{
+  "hello": "Hoi %s",
+  "online": "%s / %s online",
+  "left": "%s km",
+  "arrived": "Bijna er",
+  "hop": "Klik of druk op spatie om te springen. Houd vast om hoger te gaan.",
+  "streak": "Schadevrij",
+  "best": "Record",
+  "metres": "%s m",
+  "mute": "Geluid uit",
+  "unmute": "Geluid aan",
+  "progress": "Laden"
+}

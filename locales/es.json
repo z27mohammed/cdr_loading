@@ -1,0 +1,13 @@
+{
+  "hello": "Hola, %s",
+  "online": "%s / %s en línea",
+  "left": "%s km",
+  "arrived": "Llegando",
+  "hop": "Haz clic o pulsa Espacio para saltar. Mantén pulsado para saltar más alto.",
+  "streak": "Sin golpes",
+  "best": "Récord",
+  "metres": "%s m",
+  "mute": "Sin sonido",
+  "unmute": "Con sonido",
+  "progress": "Cargando"
+}

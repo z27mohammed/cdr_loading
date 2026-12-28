@@ -1,0 +1,13 @@
+{
+  "hello": "Selam %s",
+  "online": "%s / %s çevrimiçi",
+  "left": "%s km",
+  "arrived": "Az kaldı",
+  "hop": "Zıplamak için tıkla veya Boşluk tuşuna bas. Daha yükseğe zıplamak için basılı tut.",
+  "streak": "Temiz sürüş",
+  "best": "Rekor",
+  "metres": "%s m",
+  "mute": "Ses kapalı",
+  "unmute": "Ses açık",
+  "progress": "Yükleniyor"
+}

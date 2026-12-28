@@ -1,5 +1,5 @@
 # cdr_loading: free FiveM loading screen you can play
-> **v1.0.0, free.** Made by Cedar Scripts. Support, feedback and bug reports: https://discord.gg/N7MJxzhPAS
+> **v1.1.0, free.** Made by Cedar Scripts. Support, feedback and bug reports: https://discord.gg/N7MJxzhPAS
 
 **[▶ Play it in your browser](https://z27mohammed.github.io/cedar-demos/loading/)**, nothing to install.
 
@@ -9,7 +9,7 @@ Your players drive a lowrider to the city while they connect. The loading progre
 
 - **Frameworks:** none needed. Works with Qbox, QBCore, ESX or your own
 - **Dependencies:** none
-- **Languages:** English, Italiano, العربية (full right-to-left layout)
+- **Languages:** English, Italiano, العربية (full right-to-left layout), Deutsch, Français, Español, Português (Brasil), Türkçe, Polski, Nederlands. German, French, Spanish, Brazilian Portuguese, Turkish, Polish and Dutch are new. Better wording? Tell us on [Discord](https://discord.gg/N7MJxzhPAS)
 - **License:** MIT, free
 
 ## What players see
@@ -27,7 +27,7 @@ Your players drive a lowrider to the city while they connect. The loading progre
 1. Put `cdr_loading` in your resources folder and add `ensure cdr_loading` to server.cfg.
 2. Stop or remove your old loading screen (for example `esx_loadingscreen`). FiveM shows only one.
 3. Set your server name, slogan, Discord and tips in `config.lua`.
-4. Language: `setr ox:locale "en"` in server.cfg (or `it`, `ar`).
+4. Language: `setr ox:locale "en"` in server.cfg (or `it`, `ar`, `de`, `fr`, `es`, `pt-br`, `tr`, `pl`, `nl`).
 5. Recommended: `setr sv_showBusySpinnerOnLoadingScreen false` in server.cfg. It hides FiveM's own spinner in the bottom right corner, where the distance is shown.
 
 ## Config
@@ -47,7 +47,15 @@ To see it without a server, open `web/index.html` in a browser.
 As soon as the player's session is ready, with a short fade. If your multicharacter or spawn script closes the loading screen earlier, that works too.
 
 ## Add a language
-Copy `locales/en.json`, translate it and name it after your `ox:locale`, for example `de.json`. Texts in `config.lua` get the same key: `{ en = 'Hello', de = 'Hallo' }`.
+Copy `locales/en.json`, translate it and name it after your `ox:locale`, for example `sv.json`. Texts in `config.lua` get the same key: `{ en = 'Hello', sv = 'Hej' }`.
+
+## Changelog
+**1.1.0** (2026-12-28):
+- Seven new languages: Deutsch, Français, Español, Português (Brasil), Türkçe, Polski, Nederlands. Set them with `setr ox:locale`, for example `"de"` or `"pt-br"`. The slogan and the tips in `config.lua` have them too.
+- The font now has the Polish, Turkish, Czech, Hungarian and Romanian letters.
+- Distances are written the way the language does it: 1,200 m or 1.200 m.
+
+Your old `config.lua` keeps working.
 
 ## Credits
 Code and artwork: Cedar Scripts. Fonts: Barlow Condensed and Alexandria, both under the SIL Open Font License.

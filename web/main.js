@@ -32,7 +32,7 @@
   $('mute').addEventListener('click', () => { muted = !muted; store.set('cdr_loading_muted', muted ? '1' : '0'); showMute(); $('mute').blur(); });
 
   // ---------- game
-  let best = Number(store.get('cdr_loading_best')) || 0, shown = -1; const fmt = (n) => t('metres', n.toLocaleString('en'));
+  let best = Number(store.get('cdr_loading_best')) || 0, shown = -1; let number; try { number = new Intl.NumberFormat(d.lang === 'ar' ? 'en' : d.lang); } catch { number = new Intl.NumberFormat('en'); } const fmt = (n) => t('metres', number.format(n).replace('\u202f', '\u00a0'));
   put('best', fmt(best));
   const game = Game({ playing: !!d.game, sound, fmt, onScore(m) { if (m !== shown) { shown = m; put('streak', fmt(m)); } if (m > best) { best = m; put('best', fmt(best)); store.set('cdr_loading_best', best); } } });
   if (d.game) { put('hint', t('hop')); $('hint').hidden = false; }

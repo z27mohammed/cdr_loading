@@ -1,0 +1,13 @@
+{
+  "hello": "Hallo %s",
+  "online": "%s / %s online",
+  "left": "%s km",
+  "arrived": "Gleich da",
+  "hop": "Klick oder drück die Leertaste zum Hüpfen. Gedrückt halten für höhere Sprünge.",
+  "streak": "Saubere Fahrt",
+  "best": "Rekord",
+  "metres": "%s m",
+  "mute": "Ton aus",
+  "unmute": "Ton an",
+  "progress": "Lädt"
+}
