@@ -1,4 +1,4 @@
-# cdr_loading: free FiveM loading screen you can play
+# cdr_loading: free FiveM loading screen for Qbox, QBCore and ESX, with a game to play
 > **v1.1.0, free.** Made by Cedar Scripts. Support, feedback and bug reports: https://discord.gg/N7MJxzhPAS
 
 **[▶ Play it in your browser](https://z27mohammed.github.io/cedar-demos/loading/)**, nothing to install.
