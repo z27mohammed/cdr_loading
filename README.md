@@ -74,9 +74,9 @@ Playing while loading is fun, playing in the city too: **Cedar Arcade** puts 8 o
 
 **All demos on one road:** [scroll to drive past every script](https://z27mohammed.github.io/cedar-demos/) and try it in your browser.
 
-Cheaper together: [Interface Pack](https://cedarscripts.gumroad.com/l/cdr-interface-pack) (HUD Pro, Cedar UI) €29.99 · [Activity Pack](https://cedarscripts.gumroad.com/l/cdr-activity-pack) (Cedar Arcade, Excavation, Paparazzi, Busking Pro) €49.99 · [Cedar Complete](https://cedarscripts.gumroad.com/l/cdr-complete) (all six) €69.99
+Cheaper together: [Interface Pack](https://cedarscripts.gumroad.com/l/cdr-interface-pack) (HUD Pro, Cedar UI) €29.99
 
-Full store: https://cedarscripts.gumroad.com
+Our shops: [Tebex](https://cedar-scripts.tebex.store) (Cedar Arcade, Excavation) · [Gumroad](https://cedarscripts.gumroad.com) (the other four)
 
 **Free too:** [cdr_chess](https://github.com/z27mohammed/cdr_chess), chess at a table, others can watch live. **[Play it in your browser](https://z27mohammed.github.io/cedar-demos/chess/)**
 
